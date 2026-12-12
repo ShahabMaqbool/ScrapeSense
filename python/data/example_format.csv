@@ -1,0 +1,6 @@
+domain,contact_type,contact_value,surrounding_text,nearest_heading,source_url,label
+techvista.com.pk,email,hr@techvista.com.pk,Send your CV to hr@techvista.com.pk,Careers,https://techvista.com.pk/careers,hr
+techvista.com.pk,email,ahmed.khan@techvista.com.pk,Ahmed Khan - Founder and CEO,Leadership,https://techvista.com.pk/team,owner
+techvista.com.pk,email,info@techvista.com.pk,For general inquiries write to info@techvista.com.pk,Contact Us,https://techvista.com.pk/contact,other
+techvista.com.pk,phone,0300-1234567,Founder direct line: 0300-1234567,Our Team,https://techvista.com.pk/about,owner
+techvista.com.pk,phone,042-35761234,Head office: 042-35761234,Contact Us,https://techvista.com.pk/contact,other
